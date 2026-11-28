@@ -1,0 +1,105 @@
+﻿
+
+.edit-form-container {
+    width: 100%;
+    max-width: 100px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 160px minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+    margin-bottom: 18px;
+}
+
+.form-row > label {
+    padding-top: 8px;
+    margin: 0;
+    text-align: left;
+}
+
+.form-field {
+    min-width: 0;
+}
+
+.form-field .form-control {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-control {
+    width: 100%;
+}
+
+.notes-textarea {
+    height: 180px;
+    width: 100px;
+    resize: vertical;
+    overflow-y: auto;
+    white-space: pre-wrap;
+}
+
+.form-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.record-details {
+    width: 100%;
+    max-width: 1000px;
+}
+
+/*For details.cshtml & delete.cshtml */
+
+.detail-row {
+    display: grid;
+    grid-template-columns: 160px minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+    margin-bottom: 18px;
+}
+
+.detail-label {
+    font-weight: 600;
+}
+
+.detail-value {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.detail-notes {
+    max-height: 180px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.detail-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .detail-row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+}
+
+@media (max-width: 600px) {
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .form-row > label {
+        padding-top: 0;
+    }
+}

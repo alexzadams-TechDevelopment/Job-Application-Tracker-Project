@@ -4,70 +4,56 @@
     ViewData["Title"] = "Details";
 }
 
+<link rel="stylesheet" href="~/css/CRUD_Layout.css" />
+
 <h1>Details</h1>
 
-<div>
-    <h4>Job</h4>
-    <hr />
-    <dl class="row">
-        <dt class = "col-sm-2">
-            
-            Job Role
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.JobTitle)
-        </dd>
-    </dl>
-        <dt class = "col-sm-2">
-            Company
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.CompanyName)
-        </dd>
-    </dl>
-    <dl class="row">
-        <dt class = "col-sm-2">
-            Description
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.JobDescription)
-        </dd>
-    </dl>
-    <dl class="row">
-        <dt class = "col-sm-2">
-            Location
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.Location)
-        </dd>
-    </dl>
-    <dl class="row">
-        <dt class = "col-sm-2">
-            URL
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.JobUrl)
-        </dd>
-    </dl>
-    <dl class="row">
-        <dt class = "col-sm-2">
-            Status
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.JobStatus)
-        </dd>
-    </dl>
-    <dl class="row">
-        <dt class = "col-sm-2">
-            Date Applied
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.DateApplied)
-        </dd>
-    </dl>
-</div>
-<div>
-    <a asp-action="Edit" asp-route-id="@Model?.Id">Edit</a> |
-    <a asp-action="Index">Back to List</a>
+<h4>Job</h4>
+
+<div class="record-details">
+    <div class="detail-row">
+        <div class="detail-label">Job Role</div>
+        <div class="detail-value">@Html.DisplayFor(model => model.JobTitle)</div>
+    </div>
+
+    <div class="detail-row">
+        <div class="detail-label">Company</div>
+        <div class="detail-value">@Html.DisplayFor(model => model.CompanyName)</div>
+    </div>
+
+    <div class="detail-row">
+        <div class="detail-label">Description</div>
+        <div class="detail-value">@Html.DisplayFor(model => model.JobDescription)</div>
+    </div>
+
+    <div class="detail-row">
+        <div class="detail-label">Location</div>
+        <div class="detail-value">@Html.DisplayFor(model => model.Location)</div>
+    </div>
+
+    <div class="detail-row">
+        <div class="detail-label">URL</div>
+        <div class="detail-value">@Html.DisplayFor(model => model.JobUrl)</div>
+    </div>
+
+    <div class="detail-row">
+        <div class="detail-label">Status</div>
+        <div class="detail-value">@Html.DisplayFor(model => model.JobStatus)</div>
+    </div>
+
+    <div class="detail-row">
+        <div class="detail-label">Date Applied</div>
+        <div class="detail-value">@Html.DisplayFor(model => model.DateApplied)</div>
+    </div>
+
+    <div class="detail-row">
+        <div class="detail-label">Additional Notes</div>
+        <div class="detail-value detail-notes">@Html.DisplayFor(model => model.AdditionalNotes)</div>
+    </div>
+
+    <div class="detail-buttons">
+        <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-primary">Edit</a>
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </div>
 </div>
 

@@ -6,48 +6,48 @@
 
 <link rel="stylesheet" href="~/css/CRUD_Layout.css" />
 
-<h1>Edit</h1>
+<h1 class="title">Edit</h1>
 
-<h4>Job</h4>
+<h4 class="subTitle">Job Role: @Html.DisplayFor(model => model.JobTitle)</h4>
 <hr />
 <div class="row">
     <div class="col-md-4">
         <form asp-action="Edit">
             <div asp-validation-summary="ModelOnly" class="text-danger"></div>
             <input type="hidden" asp-for="Id" />
-             <div class="form-group form-row">
+             <div class="form-group formRow">
                 <label asp-for="JobTitle" class="control-label">Job Role</label>
-                <input asp-for="JobTitle" class="form-control" />
+                <input asp-for="JobTitle" class="formControl" placeholder="e.g. Junior Software Developer" />
                 <span asp-validation-for="JobTitle" class="text-danger"></span>
             </div>
 
-            <div class="form-group form-row">
+            <div class="form-group formRow">
                 <label asp-for="CompanyName" class="control-label">Company</label>
-                <input asp-for="CompanyName" class="form-control" />
+                <input asp-for="CompanyName" class="formControl" placeholder="Enter Company Name Here..." />
                 <span asp-validation-for="CompanyName" class="text-danger"></span>
             </div>
 
-            <div class="form-group form-row">
+            <div class="form-group formRow">
                 <label asp-for="JobDescription" class="control-label">Description</label>
-                <input asp-for="JobDescription" class="form-control" />
+                <input asp-for="JobDescription" class="formControl" placeholder="Enter Description Here..." />
                 <span asp-validation-for="JobDescription" class="text-danger"></span>
             </div>
 
-            <div class="form-group form-row">
+            <div class="form-group formRow">
                 <label asp-for="Location" class="control-label">Location</label>
-                <input asp-for="Location" class="form-control" />
+                <input asp-for="Location" class="formControl" placeholder="e.g. London" />
                 <span asp-validation-for="Location" class="text-danger"></span>
             </div>
 
-            <div class="form-group form-row">
+            <div class="form-group formRow">
                 <label asp-for="JobUrl" class="control-label">URL</label>
-                <input asp-for="JobUrl" class="form-control" />
+                <input asp-for="JobUrl" class="formControl" placeholder="e.g. www.Google.com" />
                 <span asp-validation-for="JobUrl" class="text-danger"></span>
             </div>
 
-            <div class="form-group form-row">
+            <div class="form-group formRow">
                 <label asp-for="JobStatus" class="control-label">Status</label>
-                <select asp-for="JobStatus" class="form-control">
+                <select asp-for="JobStatus" class="formControl">
                     <option value=""> Select Status</option>
                     <option value="Unapplied">Unapplied</option>
                     <option value="Pending">Pending</option>
@@ -62,22 +62,22 @@
 
 
 
-            <div class="form-group form-row">
+            <div class="form-group formRow">
                 <label asp-for="DateApplied" class="control-label">Date Applied</label>
-                <input asp-for="DateApplied" type="date" class="form-control" />
+                <input asp-for="DateApplied" type="date" class="formControl" />
                 <span asp-validation-for="DateApplied" class="text-danger"></span>
             </div>
-            <div class="form-group form-row">
+            <div class="form-group formRow">
                 <label asp-for="AdditionalNotes" class="control-label">Additional Notes</label>
-                <div class="form-field">
+                <div class="formField">
                     <textarea asp-for="AdditionalNotes"
-                              class="form-control notes-textarea"></textarea>
+                              class="formControl notesTextArea" placeholder="Add any additional details here..."></textarea>
                     <span asp-validation-for="AdditionalNotes" class="text-danger"></span>
                 </div>
             </div>
-            <div class="form-group form-row">
+            <div class="form-group formRow">
                 <div></div>
-                <div class="form-buttons">
+                <div class="formButtons">
                     <input type="submit" value="Save" class="btn btn-primary" />
 
                     <a asp-action="Index" class="btn btn-secondary">Back to List</a>

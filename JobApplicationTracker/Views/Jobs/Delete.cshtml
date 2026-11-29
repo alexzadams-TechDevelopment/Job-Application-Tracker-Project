@@ -6,53 +6,53 @@
 
 <link rel="stylesheet" href="~/css/CRUD_Layout.css" />
 
-<h1>Delete</h1>
+<h1 class="deleteTitle">Delete</h1>
 
-<h3>Are you sure you want to delete this?</h3>
-<h4>Job</h4>
+<h3 class="deleteSubTitle1">Are you sure you want to delete this?</h3>
+<h4 class="deleteSubTitle2"> Job Role: @Html.DisplayFor(model => model.JobTitle)</h4>
 
-<div class="record-details">
-    <div class="detail-row">
-        <div class="detail-label">Job Role</div>
-        <div class="detail-value">@Html.DisplayFor(model => model.JobTitle)</div>
+<div class="recordDetails">
+    <div class="detailRow">
+        <div class="detailLabel">Job Role</div>
+        <div class="detailValue">@Html.DisplayFor(model => model.JobTitle)</div>
     </div>
 
-    <div class="detail-row">
-        <div class="detail-label">Company</div>
-        <div class="detail-value">@Html.DisplayFor(model => model.CompanyName)</div>
+    <div class="detailRow">
+        <div class="detailLabel">Company</div>
+        <div class="detailValue">@Html.DisplayFor(model => model.CompanyName)</div>
     </div>
 
-    <div class="detail-row">
-        <div class="detail-label">Description</div>
-        <div class="detail-value">@Html.DisplayFor(model => model.JobDescription)</div>
+    <div class="detailRow">
+        <div class="detailLabel">Description</div>
+        <div class="detailValue">@Html.DisplayFor(model => model.JobDescription)</div>
     </div>
 
-    <div class="detail-row">
-        <div class="detail-label">Location</div>
-        <div class="detail-value">@Html.DisplayFor(model => model.Location)</div>
+    <div class="detailRow">
+        <div class="detailLabel">Location</div>
+        <div class="detailValue">@Html.DisplayFor(model => model.Location)</div>
     </div>
 
-    <div class="detail-row">
-        <div class="detail-label">URL</div>
-        <div class="detail-value">@Html.DisplayFor(model => model.JobUrl)</div>
+    <div class="detailRow">
+        <div class="detailLabel">URL</div>
+        <div class="detailValue">@Html.DisplayFor(model => model.JobUrl)</div>
     </div>
 
-    <div class="detail-row">
-        <div class="detail-label">Status</div>
-        <div class="detail-value">@Html.DisplayFor(model => model.JobStatus)</div>
+    <div class="detailRow">
+        <div class="detailLabel">Status</div>
+        <div class="detailValue">@Html.DisplayFor(model => model.JobStatus)</div>
     </div>
 
-    <div class="detail-row">
-        <div class="detail-label">Date Applied</div>
-        <div class="detail-value">@Html.DisplayFor(model => model.DateApplied)</div>
+    <div class="detailRow">
+        <div class="detailLabel">Date Applied</div>
+        <div class="detailValue">@Html.DisplayFor(model => model.DateApplied)</div>
     </div>
 
-    <div class="detail-row">
-        <div class="detail-label">Additional Notes</div>
-        <div class="detail-value detail-notes">@Html.DisplayFor(model => model.AdditionalNotes)</div>
+    <div class="detailRow">
+        <div class="detailLabel">Additional Notes</div>
+        <div class="detailValue detailNotes">@Html.DisplayFor(model => model.AdditionalNotes)</div>
     </div>
 
-    <div class="detail-buttons">
+    <div class="detailButtons">
         <form asp-action="Delete">
             <input type="hidden" asp-for="Id" />
             <input type="submit" value="Delete" class="btn btn-danger" />

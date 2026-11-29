@@ -4,49 +4,62 @@
     ViewData["Title"] = "Create";
 }
 
-<h1>Create</h1>
+<link rel="stylesheet" href="~/css/CRUD_Layout.css" />
 
-<h4>Job</h4>
-<hr />
-<div class="row">
-    <div class="col-md-4">
-        <form asp-action="Create">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<h1 class="title">Create</h1>
 
-            <div class="form-group">
-                <label asp-for="JobTitle" class="control-label">Job Role</label>
-                <input asp-for="JobTitle" class="form-control" />
+<h4 class="subTitle"></h4>
+
+
+<div class="editFormContainer">
+    <form asp-action="Create">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <div class="form-group formRow">
+            <label asp-for="JobTitle" class="control-label">Job Role</label>
+            <div class="formField">
+                <input asp-for="JobTitle" class="formControl" placeholder="e.g. Junior Software Developer" />
                 <span asp-validation-for="JobTitle" class="text-danger"></span>
             </div>
+        </div>
 
-            <div class="form-group">
-                <label asp-for="CompanyName" class="control-label">Company</label>
-                <input asp-for="CompanyName" class="form-control" />
+        <div class="form-group formRow">
+            <label asp-for="CompanyName" class="control-label">Company</label>
+            <div class="formField">
+                <input asp-for="CompanyName" class="formControl" placeholder="Enter Company Name Here..." />
                 <span asp-validation-for="CompanyName" class="text-danger"></span>
             </div>
+        </div>
 
-            <div class="form-group">
-                <label asp-for="JobDescription" class="control-label">Description</label>
-                <input asp-for="JobDescription" class="form-control" />
+        <div class="form-group formRow">
+            <label asp-for="JobDescription" class="control-label">Description</label>
+            <div class="formField">
+                <input asp-for="JobDescription" class="formControl" placeholder="Enter Description Here..." />
                 <span asp-validation-for="JobDescription" class="text-danger"></span>
             </div>
+        </div>
 
-            <div class="form-group">
-                <label asp-for="Location" class="control-label">Location</label>
-                <input asp-for="Location" class="form-control" />
+        <div class="form-group formRow">
+            <label asp-for="Location" class="control-label">Location</label>
+            <div class="formField">
+                <input asp-for="Location" class="formControl" placeholder="e.g. London" />
                 <span asp-validation-for="Location" class="text-danger"></span>
             </div>
+        </div>
 
-            <div class="form-group">
-                <label asp-for="JobUrl" class="control-label">URL</label>
-                <input asp-for="JobUrl" class="form-control" />
+        <div class="form-group formRow">
+            <label asp-for="JobUrl" class="control-label">URL</label>
+            <div class="formField">
+                <input asp-for="JobUrl" class="formControl" placeholder="e.g. www.Google.com" />
                 <span asp-validation-for="JobUrl" class="text-danger"></span>
             </div>
+        </div>
 
-            <div class="form-group">
-                <label asp-for="JobStatus" class="control-label">Status</label>
-                <select asp-for="JobStatus" class="form-control">
-                    <option value=""> Select Status</option>
+        <div class="form-group formRow">
+            <label asp-for="JobStatus" class="control-label">Status</label>
+            <div class="formField">
+                <select asp-for="JobStatus" class="formControl">
+                    <option value="">Select Status</option>
                     <option value="Unapplied">Unapplied</option>
                     <option value="Pending">Pending</option>
                     <option value="No reply">No reply</option>
@@ -54,29 +67,41 @@
                     <option value="Interview">Interview</option>
                     <option value="Success">Success</option>
                 </select>
-
                 <span asp-validation-for="JobStatus" class="text-danger"></span>
             </div>
+        </div>
 
-
-
-            <div class="form-group">
-                <label asp-for="DateApplied" class="control-label">Date Applied</label>
-                <input asp-for="DateApplied" type="date" class="form-control" />
+        <div class="form-group formRow">
+            <label asp-for="DateApplied" class="control-label">Date Applied</label>
+            <div class="formField">
+                <input asp-for="DateApplied" type="date" class="formControl" />
                 <span asp-validation-for="DateApplied" class="text-danger"></span>
             </div>
-            <div class="form-group">
-                <label asp-for="AdditionalNotes" class="control-label">Additional Notes</label>
-                <input asp-for="AdditionalNotes" class="form-control" />
-                <span asp-validation-for="DateApplied" class="text-danger"></span>
+        </div>
+
+        <div class="form-group formRow">
+            <label asp-for="AdditionalNotes" class="control-label">Additional Notes</label>
+            <div class="formField">
+                <textarea asp-for="AdditionalNotes"
+                          class="formControl notesTextArea" placeholder="Add any additional details here..."></textarea>
+                <span asp-validation-for="AdditionalNotes" class="text-danger"></span>
             </div>
-            <div class="form-group">
+        </div>
+
+        <div class="form-group formRow">
+            <div></div>
+            <div class="formButtons">
                 <input type="submit" value="Create" class="btn btn-primary" />
+
+                <a asp-action="Index" class="btn btn-secondary">Back to List</a>
             </div>
-        </form>
-    </div>
+        </div>
+
+    </form>
 </div>
 
-<div>
-    <a asp-action="Index">Back to List</a>
-</div>
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

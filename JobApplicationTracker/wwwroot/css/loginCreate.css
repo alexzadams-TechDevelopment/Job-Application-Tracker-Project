@@ -20,16 +20,17 @@
 
 }
 
+
+
 .box1 {
     width: 50%;
     height: 100%;
     border-radius: 25px;
-    background-image: linear-gradient(rgba(8, 8, 8, 0.45), rgba(8, 8, 8, 0.90)), url('/Images/introBoxImg1.jpg');
+    background-image: linear-gradient(rgba(8, 8, 8, 0.45), rgba(8, 8, 8, 0.90)), url('/Images/loginImg.jpg'); /*Open Source Image Origin: https://unsplash.com/photos/calm-lake-with-a-distant-pier-and-mountains-67MGrhzGLvM */
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     color: white;
-
     display: flex;
     flex-direction: column;
     justify-content: center;

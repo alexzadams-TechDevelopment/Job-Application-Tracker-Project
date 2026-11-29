@@ -1,60 +1,108 @@
 ﻿
 
-.edit-form-container {
-    width: 100%;
-    max-width: 100px;
+.title {
+    margin-top: 50px;
 }
 
-.form-row {
+.subTitle {
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+.deleteTitle {
+    margin-top: 50px;
+}
+
+.deleteSubTitle1 {
+    margin-top: 10px;
+}
+
+.deleteSubTitle2 {
+    margin-bottom: 25px;
+}
+
+
+.editFormContainer {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.formRow {
     display: grid;
     grid-template-columns: 160px minmax(0, 1fr);
     gap: 16px;
     align-items: start;
     margin-bottom: 18px;
+
 }
 
-.form-row > label {
-    padding-top: 8px;
-    margin: 0;
-    text-align: left;
-}
+    .formRow > label {
+        padding-top: 8px;
+        margin: 0;
+        text-align: left;
+    }
 
-.form-field {
+.formField {
     min-width: 0;
-}
-
-.form-field .form-control {
-    width: 100%;
-    box-sizing: border-box;
-}
-
-.form-control {
     width: 100%;
 }
 
-.notes-textarea {
+    .formField .formControl {
+        width: 100%;
+        box-sizing: border-box;
+        border: 1px solid #aaa;
+    }
+.formControl:focus {
+    border-color: #666;
+    box-shadow: 0 0 0 0.15rem rgba(0, 0, 0, 0.1);
+}
+
+input,
+select,
+textarea {
+    border: 1px solid #aaa !important;
+}
+    input:focus,
+    select:focus,
+    textarea:focus {
+        border-color: #666 !important;
+        box-shadow: 0 0 0 0.15rem rgba(0, 0, 0, 0.1);
+    }
+
+
+/*.formControl {
+    width: 100%;
+}*/
+
+.notesTextArea { /*notesTextArea*/
     height: 180px;
-    width: 100px;
     resize: vertical;
     overflow-y: auto;
     white-space: pre-wrap;
+    width: 100%;
 }
 
-.form-buttons {
+.formButtons {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
+    .formButtons .btn {
+        width: auto;
+        min-width: 100px;
+        padding: 8px 16px;
+    }
 
-.record-details {
+
+.recordDetails {
     width: 100%;
     max-width: 1000px;
 }
 
 /*For details.cshtml & delete.cshtml */
 
-.detail-row {
+.detailRow {
     display: grid;
     grid-template-columns: 160px minmax(0, 1fr);
     gap: 16px;
@@ -62,24 +110,24 @@
     margin-bottom: 18px;
 }
 
-.detail-label {
+.detailLabel {
     font-weight: 600;
 }
 
-.detail-value {
+.detailValue {
     min-width: 0;
     overflow-wrap: anywhere;
     white-space: pre-wrap;
 }
 
-.detail-notes {
+.detailNotes {
     max-height: 180px;
     overflow-y: auto;
     white-space: pre-wrap;
     overflow-wrap: anywhere;
 }
 
-.detail-buttons {
+.detailButtons {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -87,19 +135,19 @@
 }
 
 @media (max-width: 600px) {
-    .detail-row {
+    .detailRow {
         grid-template-columns: 1fr;
         gap: 6px;
     }
 }
 
 @media (max-width: 600px) {
-    .form-row {
+    .formRow {
         grid-template-columns: 1fr;
         gap: 6px;
     }
 
-    .form-row > label {
+    .formRow > label {
         padding-top: 0;
     }
 }

@@ -6,7 +6,6 @@
     position: relative;
     height: 1000px;
     width: 100%;
-    overflow: hidden;
     justify-content: center;
     display: flex;
     align-items: center;
@@ -26,6 +25,10 @@
     position: relative;
     z-index: 1;
     text-align: center;
+    padding: 100px;
+    margin: 100px;
+    background: linear-gradient( to bottom, rgba(5, 15, 35, 0.75), rgba(2, 5, 15, 0.90) ) !important;
+    border-radius: 50px;
 }
 
 
@@ -37,10 +40,7 @@
     align-items: center;
 }
 
-.introSubBox {
-    align-items: center;
-    margin: 100px;
-}
+
 
 .btn1 {
     margin-left: 25px;

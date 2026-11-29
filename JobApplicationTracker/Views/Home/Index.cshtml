@@ -21,8 +21,13 @@
         <h1 class="introHeader">Career Track</h1>
         <p class="introText">Tracking Made Simple</p>
 
-        <button class="btn1"> <asp-area="" asp-controller="Home"  asp-action="About"></a>About</button>
-        <button class="btn1"><asp-area="" asp-controller="Jobs" asp-action="Index">Track Now</a></button>
+        <button class="btn1" onclick="location.href='@Url.Action("About", "Home")'">
+            About
+        </button>
+
+        <button class="btn1" onclick="location.href='@Url.Action("Index", "Jobs")'">
+            Track Now
+        </button>
 
     </div>
 

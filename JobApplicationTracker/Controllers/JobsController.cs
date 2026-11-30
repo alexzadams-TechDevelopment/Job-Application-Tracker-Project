@@ -176,7 +176,7 @@ public class JobsController : Controller
     [HttpPost]
     [ValidateAntiForgeryToken]
                                             
-    public async Task<IActionResult> Create([Bind("Id,JobTitle,CompanyName,JobDescription,JobStatus,Location,JobUrl,DateApplied,AdditionalNotes")] Job job)
+    public async Task<IActionResult> Create([Bind("Id,JobTitle,CompanyName,JobDescription,JobType,JobStatus,Location,JobUrl,DateApplied,AdditionalNotes")] Job job)
     {
 
 
@@ -217,7 +217,7 @@ public class JobsController : Controller
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Edit(
     int id,
-    [Bind("Id,JobTitle,JobDescription,JobStatus,Location,JobUrl,DateApplied,AdditionalNotes")] Job job)
+    [Bind("Id,JobTitle,JobDescription,JobType,JobStatus,Location,JobUrl,DateApplied,AdditionalNotes")] Job job)
     {
         if (id != job.Id)
         {
@@ -238,6 +238,7 @@ public class JobsController : Controller
         {
             existingJob.JobTitle = job.JobTitle;
             existingJob.JobDescription = job.JobDescription;
+            existingJob.JobType = job.JobType;
             existingJob.JobStatus = job.JobStatus;
             existingJob.Location = job.Location;
             existingJob.JobUrl = job.JobUrl;

@@ -115,6 +115,9 @@ namespace JobApplicationTracker.Data.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("JobType")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("JobUrl")
                         .HasColumnType("nvarchar(max)");
 

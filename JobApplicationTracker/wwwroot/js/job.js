@@ -12,8 +12,12 @@
 
         rows.forEach(function (row) {
 
-            // Status is the fifth column (index 4)
-            const status = row.cells[5].textContent.trim().toLowerCase();
+            
+            const statusCell = row.querySelector(".jobStatus");
+
+            if (!statusCell) return;
+
+            const status = statusCell.textContent.trim().toLowerCase();
 
 
 

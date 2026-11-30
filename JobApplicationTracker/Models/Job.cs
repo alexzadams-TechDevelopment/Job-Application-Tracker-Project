@@ -6,6 +6,7 @@
         public string JobTitle { get; set; }
         public string? CompanyName { get; set; }
         public string? JobDescription { get; set; }
+        public string? JobType { get; set; }
         public string JobStatus { get; set; }
         public DateOnly? DateApplied { get; set; }
         public string? JobUrl { get; set; }

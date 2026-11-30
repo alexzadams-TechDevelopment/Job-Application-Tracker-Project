@@ -5,9 +5,8 @@
 }
 
 <link rel="stylesheet" href="~/css/JobList.css" />
-<script src="~/js/job.js"></script>
-
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="~/js/job.js" asp-append-version="true"></script>
 
 <h1 class="h1">Welcome @User.Identity?.Name!</h1>
 
@@ -81,6 +80,14 @@
                 Description
             </th>
             <th>
+                <a asp-action="Index" asp-route-sortOrder="@ViewData["JobType"]"
+                   asp-route-searchString="@ViewData["CurrentFilter"]" class="tableHeading @(ViewData["CurrentSort"]?.ToString().StartsWith("jobType") == true ? "selected" : "")">
+
+                    Status
+
+                </a>
+            </th>
+            <th>
                 <a asp-action="Index" asp-route-sortOrder="@ViewData["LocationSort"]"
                    asp-route-searchString="@ViewData["CurrentFilter"]" class="tableHeading @(ViewData["CurrentSort"]?.ToString().StartsWith("location") == true ? "selected" : "")">
                     @* @ViewData["LocationTitle"] *@
@@ -126,15 +133,18 @@
             <td>
                 @Html.DisplayFor(model => item.JobDescription)
             </td>
+                <td>
+                    @Html.DisplayFor(model => item.JobType)
+                </td>
             <td>
                 @Html.DisplayFor(model => item.Location)
             </td>
             <td>
                 @Html.DisplayFor(model => item.JobUrl)
             </td>
-            <td>
-                @Html.DisplayFor(model => item.JobStatus)
-            </td>
+                <td class="jobStatus">
+                    @Html.DisplayFor(model => item.JobStatus)
+                </td>
             <td>
                 @Html.DisplayFor(model => item.DateApplied)
             </td>

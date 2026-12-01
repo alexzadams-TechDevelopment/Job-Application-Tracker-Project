@@ -42,9 +42,15 @@
         <div class="form-group formRow">
             <label asp-for="JobType" class="control-label">Job Type</label>
             <div class="formField">
-                <input asp-for="JobType"
-                       class="formControl"
-                       placeholder="Enter contact name..." />
+                <select asp-for="JobType" class="formControl">
+                    <option value=""></option>
+                    <option value="Part-Time">Part-Time</option>
+                    <option value="Full-Time">Full-Time</option>
+                    <option value="Hybrid">Hybrid</option>
+                    <option value="Contract">Contract</option>
+                    <option value="Other">Other</option>
+
+                </select>
                 <span asp-validation-for="JobType" class="text-danger"></span>
             </div>
         </div>

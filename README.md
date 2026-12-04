@@ -56,3 +56,25 @@ alphabetically by job title, company name and location. The application date can
 
 The application uses ASP.NET Core Identity to provide user registration and login functionality. Each job application is connected with its respective user 
 account, ensuring users can only access and manage their own application records and data.
+<br/><br/>
+
+**Technologies Used**
+
+• C#
+
+• HTML/CSS
+
+• JavaScript
+
+• SQL Servers
+
+• Entity Framework Core
+
+• ASP.NET Core MVC
+
+• ASP.NET Core Identity
+
+• Chart.js
+
+• Visual Studio 2026
+
